@@ -60,12 +60,18 @@
             align-items: center;     
             gap: 8px;
         } 
+
+        .logo {
+      height: 200px;
+      width: 200px;
+    }
+
     </style>
 </head>
 <body>
     <div class="container-fluid">
         <form>
-            <h1>Log in</h1>
+           <img src="https://i.pinimg.com/736x/65/b4/ad/65b4ad928830ec0ed3e24c0403213bf4.jpg" alt="swiftylogo" class="rounded-circle logo">
 
 <br>
 
@@ -102,7 +108,7 @@
 
     <script>
         function session() {
-            let staylogin = document.getElementById("login").checked //when checked, it reads true
+            let staylogin = document.getElementById("login").checked 
             let msgpopup = document.getElementById("message")
 
             switch(staylogin) {
